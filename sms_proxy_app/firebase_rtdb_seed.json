@@ -1,0 +1,30 @@
+{
+  "licenses": {
+    "LIC-PROXY-0001": {
+      "status": "active",
+      "type": "proxy",
+      "isAdmin": true,
+      "proxyId": "proxy_01",
+      "customerName": "الإدارة الرئيسية",
+      "allowedPhone": "+967775554081",
+      "assignedUid": "Q5B8iZcP4CZRpZdCTYDstUdzIAC2",
+      "boundDeviceId": "",
+      "maxDevices": 1,
+      "expiresAt": 1893456000000,
+      "createdAt": 1766000000000
+    }
+  },
+  "users": {
+    "Q5B8iZcP4CZRpZdCTYDstUdzIAC2": {
+      "email": "proxy01@example.com",
+      "role": "admin",
+      "isAdmin": true,
+      "licenseKey": "LIC-PROXY-0001",
+      "proxyId": "proxy_01",
+      "online": false,
+      "lastHeartbeat": 0
+    }
+  },
+  "device_requests": {},
+  "sms_queue": { }
+}

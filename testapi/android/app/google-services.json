@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "32097572904",
+    "firebase_url": "https://sms-proxy-week8-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "sms-proxy-week8",
+    "storage_bucket": "sms-proxy-week8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32097572904:android:b1456fe04f2f781635fd1d",
+        "android_client_info": {
+          "package_name": "com.example.sms_proxy_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-Hp9LD499CRg616ixt-FcSz23rr_YIys"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32097572904:android:813afddee3907ac135fd1d",
+        "android_client_info": {
+          "package_name": "com.example.testapi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-Hp9LD499CRg616ixt-FcSz23rr_YIys"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,35 @@
+{
+  "rules": {
+    ".read": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'",
+    ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'",
+    "licenses": {
+      ".read": "auth != null && auth.uid === 'DH5Q34v3aZP0pTYCukGCub0cKh43'",
+      "$licenseKey": {
+        ".read": "auth != null && data.child(\"assignedUid\").val() === auth.uid"
+      }
+    },
+    "sms_queue": {
+      "proxy_01": {
+        ".indexOn": [
+          "senderUid",
+          "status"
+        ],
+        ".read": "auth != null && auth.uid === 'DH5Q34v3aZP0pTYCukGCub0cKh43' && query.orderByChild === 'senderUid' && query.equalTo === auth.uid",
+        "$messageId": {
+          ".write": "auth != null && auth.uid === 'DH5Q34v3aZP0pTYCukGCub0cKh43' && !data.exists() && root.child('licenses/LIC-PROXY-0001/status').val() === 'active' && root.child('licenses/LIC-PROXY-0001/expiresAt').val() > now && newData.child('senderUid').val() === auth.uid && newData.child('status').val() === 'queued' && (newData.child('to').val() === '775554083' || newData.child('to').val() === '+967775554083') && newData.child('body').isString() && newData.child('body').val().length > 0 && newData.child('body').val().length <= 500"
+        }
+      }
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid"
+      }
+    },
+    "device_requests": {
+      "$deviceId": {
+        ".read": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'proxy' && root.child('users').child(auth.uid).child('proxyId').val() === 'proxy_02' && (!data.exists() || data.child('authUid').val() === auth.uid)",
+        ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'proxy' && root.child('users').child(auth.uid).child('proxyId').val() === 'proxy_02' && !data.exists() && newData.child('authUid').val() === auth.uid && newData.child('deviceId').val() === $deviceId && newData.child('status').val() === 'pending' && newData.child('licenseKey').val() === '' && newData.child('proxyId').val() === '' && newData.child('expiresAt').val() === 0"
+      }
+    }
+  }
+}
